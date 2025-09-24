@@ -1,0 +1,10 @@
+streamlit
+yfinance
+pandas
+numpy
+plotly
+scipy
+sentence-transformers
+faiss-cpu
+python-dotenv
+pydantic

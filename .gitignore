@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+app/rag/index.faiss
+app/rag/meta.json
+data/raw/
+data/processed/*.parquet
+*.log
+.DS_Store
+.vscode/
+.idea/
